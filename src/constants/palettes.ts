@@ -101,7 +101,7 @@ export const colourPalettes: Palette[] = [
       { name: "Vert Avocat Clair", hex: "#5F6B2C", rgb: [95, 107, 44] },
       { name: "Vert Avocat Vif", hex: "#4D5825", rgb: [77, 88, 37] },
       { name: "Vert Olive", hex: "#8C7B43", rgb: [140, 123, 67] },
-      { name: "Belge Chaud", hex: "#CBB066", rgb: [203, 176, 102] },
+      { name: "Beige Chaud", hex: "#CBB066", rgb: [203, 176, 102] },
       { name: "Bleu Roi", hex: "#1E4195", rgb: [30, 65, 149] },
       { name: "Bleu Marine", hex: "#163C62", rgb: [22, 60, 98] },
       { name: "Bleu Pétrole", hex: "#225675", rgb: [34, 86, 117] },
